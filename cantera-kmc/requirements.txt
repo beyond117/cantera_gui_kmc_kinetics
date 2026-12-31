@@ -1,0 +1,5 @@
+# Cantera-KMC 运行依赖
+cantera>=3.0
+numpy>=1.22
+matplotlib>=3.5
+# tkinter 由 Python 标准库提供（部分 Linux 发行版需单独安装 python3-tk）

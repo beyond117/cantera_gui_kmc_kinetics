@@ -1,0 +1,8 @@
+# Cantera-Kinetics 运行依赖
+# 安装：pip install -r requirements.txt
+cantera>=3.0          # 化学机理解析与反应器时间积分（实测 3.2.0）
+numpy>=1.20           # 数组运算
+matplotlib>=3.5       # 曲线绘制（需 TkAgg 后端供界面内嵌显示）
+
+# 可选：仅 examples/selfcheck.py 的“独立积分器对拍”一组需要
+scipy>=1.7

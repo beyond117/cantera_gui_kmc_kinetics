@@ -220,14 +220,4 @@ On success they print `ALL CHECKS PASSED` and
 3. Commit your code
 4. Create Pull Request
 
-#### Gitee Feature
-
-1. You can use `Readme_XXX.md` to support different languages, such as
-   `Readme_en.md`, `Readme_zh.md`.
-2. Gitee blog [blog.gitee.com](https://blog.gitee.com)
-3. Explore open source projects [https://gitee.com/explore](https://gitee.com/explore)
-4. The most valuable open source project [GVP](https://gitee.com/gvp)
-5. The manual of Gitee [https://gitee.com/help](https://gitee.com/help)
-6. The most popular members [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
-
 > （注：部分内容由豆包 AI 生成）
